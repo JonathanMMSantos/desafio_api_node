@@ -1,0 +1,26 @@
+POST http://localhost:3333/courses
+Content-Type: application/json
+
+
+{
+    "title": "Curso de Docker"
+}
+
+###
+
+GET http://localhost:3333/courses
+
+###
+
+GET http://localhost:3333/courses/d5676043-68f4-4fd5-95a3-28177d3abc33
+
+
+------
+
+PATCH http://localhost:3333/me/avatar
+# muito grande enviar arquivos tipo json transformados em base64
+# {
+#     "avatar": "base64"
+# }
+# form data fica melhor para envio de arquivos do que passar para base64
+Content-Type: multipart/form-data
